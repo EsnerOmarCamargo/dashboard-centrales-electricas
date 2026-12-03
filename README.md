@@ -1,6 +1,6 @@
 # ¿Cómo se produce la electricidad en el mundo? Dashboard de la Global Power Plant Database
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-centrales-electricas.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://centrales-electricas-esner.streamlit.app)
 
 Este proyecto presenta en un dashboard interactivo de Streamlit el análisis exploratorio (EDA) que se hizo en la Tarea 3 del curso Programación para el análisis de datos. El tablero está pensado para directivos y profesionales que no trabajan con datos: permite filtrar las centrales por país, tipo de energía y capacidad, y explica los resultados en lenguaje sencillo.
 
@@ -10,7 +10,7 @@ Se eligió esta base porque mezcla variables numéricas muy asimétricas con var
 
 ## Dashboard publicado
 
-https://dashboard-centrales-electricas.streamlit.app
+https://centrales-electricas-esner.streamlit.app
 
 ![Dashboard funcionando](captura_dashboard.png)
 
